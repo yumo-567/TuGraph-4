@@ -1,0 +1,215 @@
+{
+  "questions": [
+    {
+      "category": "电影信息查询",
+      "question": "盗梦空间的评分是多少？"
+    },
+    {
+      "category": "电影信息查询",
+      "question": "星际穿越是哪一年上映的？"
+    },
+    {
+      "category": "电影信息查询",
+      "question": "奥本海默的导演是谁？"
+    },
+    {
+      "category": "电影信息查询",
+      "question": "蝙蝠侠：黑暗骑士崛起的上映年份？"
+    },
+    {
+      "category": "电影信息查询",
+      "question": "复仇者联盟4的时长是多少分钟？"
+    },
+    {
+      "category": "电影信息查询",
+      "question": "寄生虫这部电影有多少人投票？"
+    },
+    {
+      "category": "电影信息查询",
+      "question": "沙丘的评分是多少？"
+    },
+    {
+      "category": "电影信息查询",
+      "question": "小丑这部电影属于哪些类型？"
+    },
+    {
+      "category": "人物查询",
+      "question": "Leonardo DiCaprio 演过哪些电影？"
+    },
+    {
+      "category": "人物查询",
+      "question": "Christopher Nolan 导演了哪些电影？"
+    },
+    {
+      "category": "人物查询",
+      "question": "Tom Hanks 出生于哪一年？"
+    },
+    {
+      "category": "人物查询",
+      "question": "Scarlett Johansson 参演过哪些电影？"
+    },
+    {
+      "category": "人物查询",
+      "question": "诺兰执导的电影有哪些？"
+    },
+    {
+      "category": "人物查询",
+      "question": "Robert Downey Jr. 演过哪些电影？"
+    },
+    {
+      "category": "人物查询",
+      "question": "Meryl Streep 的主要作品有哪些？"
+    },
+    {
+      "category": "人物查询",
+      "question": "Christian Bale 演过哪些电影？"
+    },
+    {
+      "category": "类型查询",
+      "question": "有哪些科幻电影？"
+    },
+    {
+      "category": "类型查询",
+      "question": "推荐几部动作片"
+    },
+    {
+      "category": "类型查询",
+      "question": "高分喜剧电影有哪些？"
+    },
+    {
+      "category": "类型查询",
+      "question": "恐怖类型的电影有哪些？"
+    },
+    {
+      "category": "类型查询",
+      "question": "悬疑电影有哪些？"
+    },
+    {
+      "category": "类型查询",
+      "question": "剧情类电影有哪些高分作品？"
+    },
+    {
+      "category": "合作查询",
+      "question": "Leonardo DiCaprio 和谁合作最多？"
+    },
+    {
+      "category": "合作查询",
+      "question": "Leonardo DiCaprio 和 Tom Hardy 共同参演过哪些电影？"
+    },
+    {
+      "category": "合作查询",
+      "question": "诺兰和 Cillian Murphy 合作过哪些电影？"
+    },
+    {
+      "category": "合作查询",
+      "question": "Scarlett Johansson 和 Robert Downey Jr. 合作过哪些电影？"
+    },
+    {
+      "category": "合作查询",
+      "question": "Tom Cruise 和谁合作最多？"
+    },
+    {
+      "category": "合作查询",
+      "question": "Brad Pitt 和谁合作次数最多？"
+    },
+    {
+      "category": "关联路径",
+      "question": "Leonardo DiCaprio 和 Meryl Streep 之间存在几度分隔？"
+    },
+    {
+      "category": "关联路径",
+      "question": "Tom Hanks 和 Scarlett Johansson 之间的合作路径是什么？"
+    },
+    {
+      "category": "关联路径",
+      "question": "Christian Bale 和 Tom Hardy 的合作路径？"
+    },
+    {
+      "category": "关联路径",
+      "question": "两位演员之间最短合作链怎么找？"
+    },
+    {
+      "category": "关联路径",
+      "question": "Leonardo DiCaprio 和 Tom Hardy 之间隔着几步？"
+    },
+    {
+      "category": "统计查询",
+      "question": "各类型电影数量分布如何？"
+    },
+    {
+      "category": "统计查询",
+      "question": "每年上映多少部电影？"
+    },
+    {
+      "category": "统计查询",
+      "question": "哪个类型的电影最多？"
+    },
+    {
+      "category": "统计查询",
+      "question": "哪个演员参演电影最多？"
+    },
+    {
+      "category": "统计查询",
+      "question": "电影数量最多的年份是哪一年？"
+    },
+    {
+      "category": "统计查询",
+      "question": "评分最高的十部电影是哪些？"
+    },
+    {
+      "category": "推荐查询",
+      "question": "推荐几部高分电影"
+    },
+    {
+      "category": "推荐查询",
+      "question": "评分最高的10部电影"
+    },
+    {
+      "category": "推荐查询",
+      "question": "有什么好看的科幻片？"
+    },
+    {
+      "category": "推荐查询",
+      "question": "值得一看的悬疑片有哪些？"
+    },
+    {
+      "category": "推荐查询",
+      "question": "8.5分以上的电影有哪些？"
+    },
+    {
+      "category": "推荐查询",
+      "question": "2023年有哪些高分电影？"
+    },
+    {
+      "category": "边界测试",
+      "question": ""
+    },
+    {
+      "category": "边界测试",
+      "question": "查询一部不存在的电影XYZ12345的信息"
+    },
+    {
+      "category": "边界测试",
+      "question": "查询演员不存在的人演过什么电影"
+    },
+    {
+      "category": "边界测试",
+      "question": "请列出所有2025年之后的电影和全部演员信息"
+    },
+    {
+      "category": "边界测试",
+      "question": "&&&&&*((*&"
+    }
+  ],
+  "expected_coverage": {
+    "total": 50,
+    "电影信息查询": 8,
+    "人物查询": 8,
+    "类型查询": 6,
+    "合作查询": 6,
+    "关联路径": 5,
+    "统计查询": 6,
+    "推荐查询": 6,
+    "边界测试": 5
+  }
+}
